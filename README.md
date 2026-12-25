@@ -2,16 +2,16 @@
 
 Scrape TikTok with a JSON API. This repo has working Python examples for DataGuru's TikTok scraper APIs: TikTok Post, TikTok Profile, TikTok Search and TikTok Shop.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0009 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0008 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## TikTok APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [TikTok Post](#tiktok-post) | Get details of a public TikTok post/video: caption, creator, video download links, music, views, likes, shares and bookmarks. | $0.0009 | [https://dataguru.cc/apis/tiktok-post/](https://dataguru.cc/apis/tiktok-post/) |
-| [TikTok Profile](#tiktok-profile) | Get a public TikTok profile: username, name, bio, follower and following counts, likes, verification, stats and profile photo. | $0.0009 | [https://dataguru.cc/apis/tiktok-profile/](https://dataguru.cc/apis/tiktok-profile/) |
-| [TikTok Search](#tiktok-search) | Search TikTok for videos by keyword or hashtag with metrics, music details, and media URLs. | $0.0013 | [https://dataguru.cc/apis/tiktok-search/](https://dataguru.cc/apis/tiktok-search/) |
-| [TikTok Shop](#tiktok-shop) | Scrape TikTok Shop product details, sale price, sales count, creator commission rate and seller profile. | $0.0009 | [https://dataguru.cc/apis/tiktok-shop/](https://dataguru.cc/apis/tiktok-shop/) |
+| [TikTok Post](#tiktok-post) | Get details of a public TikTok post/video: caption, creator, video download links, music, views, likes, shares and bookmarks. | $0.0008 | [https://dataguru.cc/apis/tiktok-post/](https://dataguru.cc/apis/tiktok-post/) |
+| [TikTok Profile](#tiktok-profile) | Get a public TikTok profile: username, name, bio, follower and following counts, likes, verification, stats and profile photo. | $0.0008 | [https://dataguru.cc/apis/tiktok-profile/](https://dataguru.cc/apis/tiktok-profile/) |
+| [TikTok Search](#tiktok-search) | Search TikTok for videos by keyword or hashtag with metrics, music details, and media URLs. | $0.0059 | [https://dataguru.cc/apis/tiktok-search/](https://dataguru.cc/apis/tiktok-search/) |
+| [TikTok Shop](#tiktok-shop) | Scrape TikTok Shop product details, sale price, sales count, creator commission rate and seller profile. | $0.0008 | [https://dataguru.cc/apis/tiktok-shop/](https://dataguru.cc/apis/tiktok-shop/) |
 
 ## Quick start
 
@@ -46,7 +46,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get details of a public TikTok post/video: caption, creator, video download links, music, views, likes, shares and bookmarks.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tiktok/post`
-- Price: $0.0009 per successful request ($0.90 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/tiktok-post/
 - Documentation: https://dataguru.cc/documentation/tiktok-post/
@@ -225,7 +225,7 @@ Values are type placeholders from the API's published schema, not real data.
 Get a public TikTok profile: username, name, bio, follower and following counts, likes, verification, stats and profile photo.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tiktok/profile`
-- Price: $0.0009 per successful request ($0.90 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/tiktok-profile/
 - Documentation: https://dataguru.cc/documentation/tiktok-profile/
@@ -317,7 +317,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search TikTok for videos by keyword or hashtag with metrics, music details, and media URLs.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tiktok/search`
-- Price: $0.0013 per request ($1.30 per 1,000)
+- Price: $0.0059 per successful request ($5.90 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/tiktok-search/
 - Documentation: https://dataguru.cc/documentation/tiktok-search/
@@ -325,7 +325,7 @@ Search TikTok for videos by keyword or hashtag with metrics, music details, and 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
 | `limit` | integer | no | Number of video results to return. Default: `5`. |
-| `query` | string | yes | Search keyword, hashtag or search URL (e.g. cooking or |
+| `query` | string | yes | Search keyword, hashtag or search URL (e.g. cooking or #cooking) |
 
 **Response fields:** `query`, `search_url`, `total_results`, `results`, plus `_metadata`
 
@@ -407,7 +407,7 @@ Values are type placeholders from the API's published schema, not real data.
 Scrape TikTok Shop product details, sale price, sales count, creator commission rate and seller profile.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tiktok/shop`
-- Price: $0.0009 per successful request ($0.90 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/tiktok-shop/
 - Documentation: https://dataguru.cc/documentation/tiktok-shop/
