@@ -4,7 +4,7 @@ Runs DataGuru's TikTok APIs and prints the JSON they return:
   - TikTok Post: $0.0008 per successful request ($0.80 per 1,000)
   - TikTok Profile: $0.0008 per successful request ($0.80 per 1,000)
   - TikTok Search: $0.0059 per successful request ($5.90 per 1,000)
-  - TikTok Shop: $0.0008 per successful request ($0.80 per 1,000)
+  - TikTok Shop: $0.0035 per successful request ($3.50 per 1,000)
 
 Setup:
     pip install -r requirements.txt
